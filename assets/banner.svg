@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Iago Camilo, Desenvolvedor Full-Stack e Agentes de IA">
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#9d8cff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#9d8cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="#0d0f1e"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glow)"/>
+  <text x="64" y="86" font-family="Consolas, 'IBM Plex Mono', monospace" font-size="20" fill="#6f7499">Gama, DF · Engenharia de Software</text>
+  <text x="62" y="160" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="64" fill="#eef0ff" letter-spacing="-2">Iago Camilo</text>
+  <text x="64" y="212" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="30" fill="#eef0ff">Desenvolvedor Full-Stack · <tspan fill="#9d8cff">Agentes de IA</tspan></text>
+  <rect x="64" y="236" width="225" height="5" rx="2.5" fill="#ffb547"/>
+  <g font-family="Consolas, 'IBM Plex Mono', monospace" font-size="17">
+    <rect x="780" y="70" width="356" height="170" rx="14" fill="#13162b" stroke="#262b4d"/>
+    <text x="804" y="104" fill="#9d8cff">api</text><text x="884" y="104" fill="#a9add0">POST /planejamentos</text>
+    <text x="804" y="136" fill="#9d8cff">fila</text><text x="884" y="136" fill="#a9add0">tarefa enfileirada</text>
+    <text x="804" y="168" fill="#9d8cff">claude</text><text x="884" y="168" fill="#a9add0">tool use → schema ok</text>
+    <text x="804" y="208" fill="#ffb547">saída</text><text x="884" y="208" fill="#eef0ff">PDF · HTML · JSON ✓</text>
+  </g>
+</svg>
